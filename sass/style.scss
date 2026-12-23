@@ -348,10 +348,12 @@ h3 { font-size: 1.2rem; font-variation-settings: "opsz" 24; letter-spacing: -0.0
 .notfound .lead, .notfound .article-head { margin-left: auto; margin-right: auto; }
 
 // Code highlighting (class-based; one dark scheme for both themes)
-pre code .z-comment { color: var(--code-muted); }
-pre code .z-string { color: #A8D8CF; }
-pre code .z-keyword, pre code .z-storage { color: #E0A64B; }
-pre code .z-constant, pre code .z-support { color: #86CCC1; }
+// Classes are numbered per colour of the light theme (see giallo-light.css):
+// 1 constant, 2 string, 5 comment, 8 keyword
+pre code .z-l-5 { color: var(--code-muted); }
+pre code .z-l-2 { color: #A8D8CF; }
+pre code .z-l-8 { color: #E0A64B; }
+pre code .z-l-1 { color: #86CCC1; }
 
 // Footer
 .site-footer { background: var(--bg-alt); border-top: 1px solid var(--line); padding: clamp(40px, 6vw, 72px) 0 24px; color: var(--muted); font-size: 0.95rem; }
